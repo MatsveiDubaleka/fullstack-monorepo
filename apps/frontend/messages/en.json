@@ -1,0 +1,18 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "title": "Notes",
+  "description": "Save short notes and find them again after reloading the page.",
+  "language": "Interface language",
+  "noteLabel": "Note text",
+  "noteHelp": "Up to 120 characters.",
+  "addNote": "Add note",
+  "saving": "Saving…",
+  "saved": "Note saved.",
+  "loadError": "Could not load notes.",
+  "saveError": "Could not save your note. Try again.",
+  "invalidNote": "Enter some text for the note.",
+  "retry": "Try again",
+  "loading": "Loading notes…",
+  "empty": "No notes yet.",
+  "recent": "Recent notes"
+}

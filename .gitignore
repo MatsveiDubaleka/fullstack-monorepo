@@ -1,0 +1,13 @@
+node_modules/
+.output/
+.nitro/
+.tanstack/
+dist/
+*.tsbuildinfo
+.env*
+!.env.example
+apps/frontend/src/paraglide/
+apps/frontend/src/routeTree.gen.ts
+apps/frontend/project.inlang/cache/
+.DS_Store
+.local/

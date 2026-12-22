@@ -1,0 +1,28 @@
+{
+  "name": "fullstack-monorepo",
+  "private": true,
+  "packageManager": "pnpm@12.11.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter './apps/*' dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "db:up": "docker compose up -d --wait postgres",
+    "db:stop": "docker compose stop postgres",
+    "db:generate": "pnpm --filter @starter/backend db:generate",
+    "db:migrate": "pnpm --filter @starter/backend db:migrate",
+    "dev:local": "node scripts/dev-local.mjs"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24.18.0",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "embedded-postgres": "17.9.0-beta.17"
+  }
+}
